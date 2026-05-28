@@ -1,0 +1,11 @@
+# Binaries
+adb-qr
+adb-qr.exe
+
+# Build output
+dist/
+
+# Go toolchain
+*.test
+*.out
+vendor/
